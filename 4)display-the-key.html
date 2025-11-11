@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+ <!-- 4.) Detect and display the key that the user presses on the keyboard.  -->
+    <h1> you  pressed: <span id="keyName"></span></h1>
+
+
+    <script>
+        let key=document.addEventListener('keydown', function(e){
+            document.getElementById('keyName').innerText= e.key
+        })
+    </script>
+</body>
+</html>

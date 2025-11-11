@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+
+    <script>
+        let div=document.createElement('div')
+        document.body.appendChild(div)
+
+        ///appending h1
+
+        let header=document.createElement('h1')
+        header.innerText="veeresh bhavikatti"
+        div.appendChild(header)
+
+        //appending age
+
+        let age =document.createElement('h2')
+        age.innerText="Age:21"
+        div.appendChild(age)
+
+
+        ////removing the age
+        div.removeChild(age)
+    </script>
+</body>
+</html>

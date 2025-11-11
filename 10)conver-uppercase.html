@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Auto Uppercase Input</title>
+</head>
+<body>
+
+    <input type="text" id="nameInput" placeholder="Type here..." />
+
+    <script>
+        let input = document.getElementById("nameInput");
+
+        input.addEventListener("input", function() {
+            input.value = input.value.toUpperCase();  // Convert to UPPERCASE
+        });
+    </script>
+
+</body>
+</html>

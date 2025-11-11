@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #box {
+            width: 300px;
+            height: 150px;
+            background-color: lightblue;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+            margin: 100px;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="box">
+        Double-click me
+    </div>
+
+    <script>
+        const box=document.getElementById('box')
+
+        box.addEventListener('dblclick', ()=>{
+            box.style.backgroundColor='green';
+            box.textContent='backgrounf is changed'
+        } );
+    </script>
+</body>
+
+</html>

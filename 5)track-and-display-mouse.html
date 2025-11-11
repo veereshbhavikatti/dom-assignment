@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mouse Position Tracker</title>
+
+    <style>
+        #trackArea {
+            width: 400px;
+            height: 200px;
+            background-color: lightblue;
+            border: 2px solid black;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Move your mouse inside the box</h2>
+
+    <div id="trackArea"></div>
+
+    <p>X: <span id="xPos">0</span> | Y: <span id="yPos">0</span></p>
+
+    <script>
+        let box = document.getElementById("trackArea");
+
+        box.addEventListener("mousemove", function(event) {
+            document.getElementById("xPos").innerText = event.offsetX;
+            document.getElementById("yPos").innerText = event.offsetY;
+        });
+    </script>
+
+</body>
+</html>

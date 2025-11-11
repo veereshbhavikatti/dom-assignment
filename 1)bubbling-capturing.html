@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <div id="div1" style="padding:30px; background: lightblue;">
+        DIV 1
+        <div id="div2" style="padding:30px; background: lightgreen;">
+            DIV 2
+            <button id="btn">Click Me</button>
+        </div>
+    </div>
+
+
+    <div id="div3" style="padding:30px; background: lightblue;">
+        DIV 3
+        <div id="div4" style="padding:30px; background: lightgreen;">
+            DIV 4
+            <button id="btn2">Click Me</button>
+        </div>
+    </div>
+
+    <script>
+        ////////// 1=>different between the bubbling and capuring events
+
+        /*Events-bubbling--
+        1)It flows inner element to outer element.
+        2)It is the default behavior.
+        3)The target element is handled first, then parent
+        4)used with -addEventListener(event,handler) (default false)
+        */
+        document.getElementById("div1").addEventListener("click", function () {
+            alert("DIV 1 clicked");
+        });
+
+        document.getElementById("div2").addEventListener("click", function () {
+            alert("DIV 2 clicked");
+        });
+
+        document.getElementById("btn").addEventListener("click", function () {
+            alert("BUTTON clicked");
+        });
+
+        //////////capturing event
+        /*
+        1)It flows outer element to inner element.
+        2) capturing happense only when the sapecfied.
+        3)parent handle firs and target element last.
+        4)used with addEventListener(event,handler,true)
+        */
+        document.getElementById("div3").addEventListener("click", function () {
+            alert("DIV 3 clicked");
+        }, true);  // capturing enabled
+
+        document.getElementById("div4").addEventListener("click", function () {
+            alert("DIV 4 clicked");
+        }, true);
+
+        document.getElementById("btn2").addEventListener("click", function () {
+            alert("BUTTON clicked");
+        }, true);
+
+    </script>
+</body>
+
+</html>
